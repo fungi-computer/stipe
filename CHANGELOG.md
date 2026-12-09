@@ -1,5 +1,14 @@
 # @fungi.computer/stipe
 
+## 0.1.2
+
+### Patch Changes
+
+- Changes since 0.1.1:
+
+  - fix(stipe): lead the readme with why to use it
+  - fix(stipe): say what the readme theme shot shows
+
 ## 0.1.1
 
 ### Patch Changes

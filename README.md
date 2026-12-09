@@ -3,7 +3,21 @@
 Stipe is the shared look of Fungi's interfaces: one stylesheet of Tailwind and
 daisyUI themes, spacing, fonts and material tokens.
 
-![Stipe's maintained themes compared in the Caps workbench: Latte, Mocha, Phosphor, Field guide and more](docs/media/readme-themes.png)
+![Stipe's themes side by side: the same computer picker in Latte, Mocha, Phosphor and Field guide](docs/media/readme-themes.png)
+
+Setting `data-theme` on the page swaps the whole palette at once.
+
+## Why use it
+
+- One stylesheet gives you Tailwind v4 and daisyUI 5 themes, a spacing scale,
+  fonts and material tokens.
+- Over a dozen maintained themes, including `latte`, `mocha`, `phosphor` and
+  `field-guide`, switched with `data-theme`.
+- Change the theme at runtime with `applyTheme`, `getTheme` and
+  `subscribeTheme`; Stipe stores nothing and emits no global events.
+- Self-hosted fonts and a named spacing scale (`p-lg`, `gap-sm`) work as soon as
+  the stylesheet loads.
+- Without any `data-theme`, the page follows the reader's light or dark setting.
 
 ## Quick start
 
