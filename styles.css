@@ -764,8 +764,13 @@
 [data-theme="mocha"],
 [data-theme="light"],
 [data-theme="dark"] {
+  /* Foreground ink becomes light in dark palettes. Depth must still darken. */
   --stipe-shadow-raised: 0 1px 2px
-    color-mix(in oklab, var(--color-base-content) 6%, transparent);
+    color-mix(
+      in oklab,
+      light-dark(var(--color-base-content), black) 6%,
+      transparent
+    );
   --stipe-shadow-inset: none;
   --stipe-shadow-edge: none;
   --stipe-display-gasket-face: var(--color-base-200);
